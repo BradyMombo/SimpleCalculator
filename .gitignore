@@ -3,5 +3,6 @@ bin/
 obj/
 publish/
 artifacts/
+publishsc/
 Output/
 *.user
