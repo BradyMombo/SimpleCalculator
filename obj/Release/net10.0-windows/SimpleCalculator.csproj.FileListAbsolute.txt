@@ -16,3 +16,4 @@ C:\Homework (Root)\Week 12\SimpleCalculator\obj\Release\net10.0-windows\SimpleCa
 C:\Homework (Root)\Week 12\SimpleCalculator\obj\Release\net10.0-windows\ref\SimpleCalculator.dll
 C:\Homework (Root)\Week 12\SimpleCalculator\obj\Release\net10.0-windows\SimpleCa.54ECE035.Up2Date
 C:\Homework (Root)\Week 12\SimpleCalculator\obj\Release\net10.0-windows\SimpleCalculator.sourcelink.json
+C:\Homework (Root)\Week 12\SimpleCalculator\bin\Release\net10.0-windows\Help.txt
